@@ -145,7 +145,7 @@ chown -R www-data:www-data /var/www/html
 
 # Carpetas 755: el dueño todo; los demás puede leer y entrar. 
 
-find /var/www/html -type d -exec chmod 755 {} \ 
+find /var/www/html -type d -exec chmod 755 {} \;
 
 
 
